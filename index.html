@@ -32,7 +32,7 @@ let start = performance.now();
 c.onclick = () => start = performance.now();   // тап: расцвести заново
 
 function frame(now){
-  const t = (now-start)/200, bloom = ease((t-.3)/4);
+  const t = (now-start)/500, bloom = ease((t-.3)/4);
   g.fillStyle = "#000"; g.fillRect(0,0,W,H);
   const yaw = t*0.35, pitch = 0.95;
   const out = pts.map(p => {
